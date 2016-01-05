@@ -1,1 +1,5 @@
 Hello everyone, Today we are going to talk about a website called [3hax.com](http://3hax.com). This is a website where all type of gaming stuff is available. You can download cheats for android, ios games for free. The benefit would be you don't need to spend huge bucks over google play store or ios stores. We are a team who all work for your needs. We are giving our best to provide you best facilities as possible. There are certain games available which are very hard to cheat either like [Clash of Clans](http://3hax.com/clash-of-clans/), [Pirate kings](http://3hax.com/pirate-king/), [hay day](http://3hax.com/hay-day/) and much more. But our team have well experience of over 4 years. If you want to play any game without any limitations then must visit our website here.
+
+Right now we are building our team as fast as possible by giving more trust to our customers. Thanks to Github who given us a chance to promote cool stuff here.
+
+3hax.com
